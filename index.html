@@ -1,0 +1,67 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulario de Registro</title>
+    <link rel="stylesheet" href="index.css">
+</head>
+<body>
+    <form action="" method="POST">
+        <h2>Formulario de Registro</h2>
+        <fieldset>
+            <legend>Datos personales</legend>
+            <div class="form-group">
+                <label for="nombre">Nombre completo:</label>
+                <input type="text" id="nombre" name="user_name" placeholder="Ej: Juan Perez" required>
+            </div>
+            <div class="form-group">
+                <label for="correo">Correo electrónico:</label>
+                <input type="email" id="correo" name="user_email" placeholder="nombre@correo.com" required>
+            </div>
+            <div class="form-group">
+                <label for="telefono">Teléfono:</label>
+                <input type="tel" id="telefono" name="user_phone" placeholder="3001234567">
+            </div>
+        </fieldset>
+        <fieldset>
+            <legend>Información adicional</legend>
+
+            <div class="form-group">
+                <label for="interes">Interés principal:</label>
+                <select id="interes" name="user_interest" required>
+                    <option value="">Seleccionar</option>
+                    <option value="desarrollo">Desarrollo Web</option>
+                    <option value="bases_datos">Bases de Datos</option>
+                    <option value="analisis">Análisis de Requerimientos</option>
+                </select>
+            </div>
+            <div class="radio-section">
+                <span class="label-style">Preferencia de contacto:</span>
+                <div class="radio-group">
+                    <input type="radio" id="contacto_correo" name="contact_preference" value="correo" checked>
+                    <label for="contacto_correo">Correo</label>
+                </div>
+                <div class="radio-group">
+                    <input type="radio" id="contacto_telefono" name="contact_preference" value="telefono">
+                    <label for="contacto_telefono">Teléfono</label>
+                </div>
+            </div>
+            <div class="form-group">
+                <label for="mensaje">Comentarios:</label>
+                <textarea id="mensaje" name="user_message" rows="4" placeholder="Escribe aquí tu mensaje"></textarea>
+            </div>
+        </fieldset>
+        <div class="checkbox-group">
+            <input type="checkbox" id="terminos" name="acepta_terminos" value="si" required>
+            <label for="terminos">Acepto los términos y condiciones</label>
+        </div>
+
+        <button type="submit">Enviar información</button>
+
+        <footer>
+            <p>© 2026 Mi sitio web. Todos los derechos reservados a ADSO18.</p>
+        </footer>
+    </form>
+</body>
+</html>
